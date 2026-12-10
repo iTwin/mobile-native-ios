@@ -21,7 +21,7 @@ let package = Package(
   targets: [
     .binaryTarget(
         name: "IModelJsNative",
-        url: "https://github.com/iTwin/mobile-native-ios/releases/download/5.17.22/IModelJsNative.xcframework.zip",
-        checksum: "a976950986e781e98a3693f40abb2f20bba19002e40aed14796c66a851b87ec2")
+        url: "https://github.com/iTwin/mobile-native-ios/releases/download/5.17.23/IModelJsNative.xcframework.zip",
+        checksum: "2e4a274744e97e388f4f88cb316f432d31bdfbd86259262d0d5b3eb0167fddee")
   ]
 )
